@@ -1,0 +1,1 @@
+ - To avoid errors on deleting related models, be sure to specify "on_delete = django.db.models.deletion.DO_NOTHING" on ForeignKey and OneToOne fields in your model.
